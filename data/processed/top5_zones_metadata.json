@@ -1,0 +1,32 @@
+[
+  {
+    "PULocationID": 237,
+    "Zone": "Upper East Side South",
+    "Borough": "Manhattan",
+    "trip_count": 1867943
+  },
+  {
+    "PULocationID": 161,
+    "Zone": "Midtown Center",
+    "Borough": "Manhattan",
+    "trip_count": 1857628
+  },
+  {
+    "PULocationID": 132,
+    "Zone": "JFK Airport",
+    "Borough": "Queens",
+    "trip_count": 1849036
+  },
+  {
+    "PULocationID": 236,
+    "Zone": "Upper East Side North",
+    "Borough": "Manhattan",
+    "trip_count": 1687269
+  },
+  {
+    "PULocationID": 162,
+    "Zone": "Midtown East",
+    "Borough": "Manhattan",
+    "trip_count": 1378605
+  }
+]

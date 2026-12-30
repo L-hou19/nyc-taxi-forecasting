@@ -1,0 +1,392 @@
+{
+  "features_1h": [
+    "lag_1",
+    "lag_24",
+    "lag_168",
+    "rolling_mean_3h",
+    "rolling_mean_24h",
+    "rolling_mean_168h",
+    "rolling_std_24h",
+    "hour",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_holiday",
+    "is_holiday_eve",
+    "is_holiday_after",
+    "temperature_2m",
+    "precipitation",
+    "snowfall",
+    "wind_speed_10m",
+    "weather_code",
+    "is_heavy_rain_or_snow"
+  ],
+  "features_24h": [
+    "lag_24",
+    "lag_168",
+    "rolling_mean_24h_s24",
+    "rolling_mean_168h_s24",
+    "rolling_std_24h_s24",
+    "hour",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_holiday",
+    "is_holiday_eve",
+    "is_holiday_after",
+    "temperature_2m",
+    "precipitation",
+    "snowfall",
+    "wind_speed_10m",
+    "weather_code",
+    "is_heavy_rain_or_snow"
+  ],
+  "series": [
+    {
+      "series_id": "citywide",
+      "series_name": "Citywide (All NYC Zones)",
+      "n_train": 6385,
+      "n_val": 744,
+      "n_test": 1464,
+      "prophet_best_config": {
+        "growth": "flat",
+        "seasonality_mode": "additive",
+        "yearly_seasonality": false,
+        "cps": 0.01
+      },
+      "prophet_val_mae": 925.819,
+      "prophet_val_smape": 31.735,
+      "prophet_val_mape": 36.613,
+      "xgb_24h": {
+        "best_iteration": 151,
+        "val_rmse": 544.603,
+        "val_mae": 360.304,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      "xgb_1h": {
+        "best_iteration": 384,
+        "val_rmse": 325.374,
+        "val_mae": 222.693,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      }
+    },
+    {
+      "series_id": "zone_237",
+      "series_name": "Upper East Side South (Manhattan)",
+      "n_train": 6385,
+      "n_val": 744,
+      "n_test": 1464,
+      "prophet_best_config": {
+        "growth": "flat",
+        "seasonality_mode": "additive",
+        "yearly_seasonality": 1,
+        "cps": 0.01
+      },
+      "prophet_val_mae": 64.427,
+      "prophet_val_smape": 53.429,
+      "prophet_val_mape": 60.93,
+      "xgb_24h": {
+        "best_iteration": 197,
+        "val_rmse": 39.466,
+        "val_mae": 27.053,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      "xgb_1h": {
+        "best_iteration": 186,
+        "val_rmse": 30.699,
+        "val_mae": 20.969,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      }
+    },
+    {
+      "series_id": "zone_161",
+      "series_name": "Midtown Center (Manhattan)",
+      "n_train": 6385,
+      "n_val": 744,
+      "n_test": 1464,
+      "prophet_best_config": {
+        "growth": "flat",
+        "seasonality_mode": "additive",
+        "yearly_seasonality": 1,
+        "cps": 0.01
+      },
+      "prophet_val_mae": 55.455,
+      "prophet_val_smape": 56.495,
+      "prophet_val_mape": 62.17,
+      "xgb_24h": {
+        "best_iteration": 127,
+        "val_rmse": 47.972,
+        "val_mae": 31.991,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      "xgb_1h": {
+        "best_iteration": 168,
+        "val_rmse": 31.13,
+        "val_mae": 21.364,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      }
+    },
+    {
+      "series_id": "zone_132",
+      "series_name": "JFK Airport (Queens)",
+      "n_train": 6385,
+      "n_val": 744,
+      "n_test": 1464,
+      "prophet_best_config": {
+        "growth": "linear",
+        "seasonality_mode": "multiplicative",
+        "yearly_seasonality": 2,
+        "cps": 0.05
+      },
+      "prophet_val_mae": 31.687,
+      "prophet_val_smape": 33.714,
+      "prophet_val_mape": 32.048,
+      "xgb_24h": {
+        "best_iteration": 166,
+        "val_rmse": 40.388,
+        "val_mae": 29.829,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      "xgb_1h": {
+        "best_iteration": 179,
+        "val_rmse": 38.804,
+        "val_mae": 28.002,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      }
+    },
+    {
+      "series_id": "zone_236",
+      "series_name": "Upper East Side North (Manhattan)",
+      "n_train": 6385,
+      "n_val": 744,
+      "n_test": 1464,
+      "prophet_best_config": {
+        "growth": "flat",
+        "seasonality_mode": "multiplicative",
+        "yearly_seasonality": 1,
+        "cps": 0.01
+      },
+      "prophet_val_mae": 54.583,
+      "prophet_val_smape": 58.812,
+      "prophet_val_mape": 62.031,
+      "xgb_24h": {
+        "best_iteration": 188,
+        "val_rmse": 38.067,
+        "val_mae": 24.236,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      "xgb_1h": {
+        "best_iteration": 190,
+        "val_rmse": 31.066,
+        "val_mae": 20.277,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      }
+    },
+    {
+      "series_id": "zone_162",
+      "series_name": "Midtown East (Manhattan)",
+      "n_train": 6385,
+      "n_val": 744,
+      "n_test": 1464,
+      "prophet_best_config": {
+        "growth": "flat",
+        "seasonality_mode": "additive",
+        "yearly_seasonality": 1,
+        "cps": 0.01
+      },
+      "prophet_val_mae": 36.448,
+      "prophet_val_smape": 46.78,
+      "prophet_val_mape": 59.143,
+      "xgb_24h": {
+        "best_iteration": 163,
+        "val_rmse": 34.184,
+        "val_mae": 23.056,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      },
+      "xgb_1h": {
+        "best_iteration": 199,
+        "val_rmse": 26.165,
+        "val_mae": 18.198,
+        "params": {
+          "n_estimators": 1500,
+          "learning_rate": 0.03,
+          "max_depth": 6,
+          "subsample": 0.85,
+          "colsample_bytree": 0.85,
+          "min_child_weight": 5,
+          "reg_alpha": 0.1,
+          "reg_lambda": 1.0,
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "early_stopping_rounds": 50,
+          "random_state": 42,
+          "n_jobs": -1
+        }
+      }
+    }
+  ]
+}

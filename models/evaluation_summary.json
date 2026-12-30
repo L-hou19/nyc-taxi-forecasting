@@ -1,0 +1,73 @@
+{
+  "winners_by_series": [
+    {
+      "series_id": "citywide",
+      "series_name": "Citywide (All NYC Zones)",
+      "model": "XGBoost_1h",
+      "mae": 319.54,
+      "rmse": 462.65,
+      "mape_pct": 11.92,
+      "smape_pct": 10.46
+    },
+    {
+      "series_id": "zone_132",
+      "series_name": "JFK Airport (Queens)",
+      "model": "XGBoost_1h",
+      "mae": 32.16,
+      "rmse": 43.51,
+      "mape_pct": 44.75,
+      "smape_pct": 24.92
+    },
+    {
+      "series_id": "zone_161",
+      "series_name": "Midtown Center (Manhattan)",
+      "model": "XGBoost_1h",
+      "mae": 25.98,
+      "rmse": 38.51,
+      "mape_pct": 29.59,
+      "smape_pct": 20.14
+    },
+    {
+      "series_id": "zone_162",
+      "series_name": "Midtown East (Manhattan)",
+      "model": "XGBoost_1h",
+      "mae": 20.54,
+      "rmse": 30.05,
+      "mape_pct": 24.64,
+      "smape_pct": 19.46
+    },
+    {
+      "series_id": "zone_236",
+      "series_name": "Upper East Side North (Manhattan)",
+      "model": "XGBoost_1h",
+      "mae": 24.15,
+      "rmse": 36.2,
+      "mape_pct": 33.02,
+      "smape_pct": 23.79
+    },
+    {
+      "series_id": "zone_237",
+      "series_name": "Upper East Side South (Manhattan)",
+      "model": "XGBoost_1h",
+      "mae": 25.28,
+      "rmse": 38.12,
+      "mape_pct": 26.56,
+      "smape_pct": 20.19
+    }
+  ],
+  "shap_case_studies": {
+    "rush_hour_timestamp": "2024-12-03 18:00:00",
+    "rush_hour_actual": 9159.0,
+    "rush_hour_pred_xgb_1h": 9495.0,
+    "rush_hour_pred_xgb_24h": 8792.3,
+    "rush_hour_pred_prophet": 7146.2,
+    "rush_hour_pred_naive": 7811.0,
+    "anomaly_timestamp": "2024-11-28 18:00:00",
+    "anomaly_label": "Thanksgiving Day",
+    "anomaly_actual": 4263.0,
+    "anomaly_pred_xgb_1h": 4608.5,
+    "anomaly_pred_xgb_24h": 7748.5,
+    "anomaly_pred_prophet": 7631.7,
+    "anomaly_pred_naive": 10812.0
+  }
+}

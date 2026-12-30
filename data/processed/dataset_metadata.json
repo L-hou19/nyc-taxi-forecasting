@@ -1,0 +1,8 @@
+{
+  "year": 2024,
+  "raw_rows": 41169720,
+  "clean_rows": 39439486,
+  "retention_pct": 95.8,
+  "unique_pickup_zones": 261,
+  "hourly_zone_rows": 1005721
+}

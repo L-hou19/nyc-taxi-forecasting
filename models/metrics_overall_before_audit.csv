@@ -1,0 +1,19 @@
+series_id,series_name,model,mae,rmse,mape_pct,smape_pct,zero_demand_hours,n_hours
+citywide,Citywide (All NYC Zones),Seasonal-Naive,932.47,1490.16,28.59,22.69,0,1464
+citywide,Citywide (All NYC Zones),Prophet,1129.33,1417.5,51.62,36.64,0,1464
+citywide,Citywide (All NYC Zones),XGBoost,320.17,463.2,11.4,10.16,0,1464
+zone_237,Upper East Side South (Manhattan),Seasonal-Naive,63.54,106.86,48.99,34.76,7,1464
+zone_237,Upper East Side South (Manhattan),Prophet,73.53,96.43,116.74,61.02,7,1464
+zone_237,Upper East Side South (Manhattan),XGBoost,25.32,37.91,25.74,19.91,7,1464
+zone_161,Midtown Center (Manhattan),Seasonal-Naive,51.55,88.52,43.14,31.0,0,1464
+zone_161,Midtown Center (Manhattan),Prophet,77.57,103.69,204.46,58.46,0,1464
+zone_161,Midtown Center (Manhattan),XGBoost,25.62,38.13,27.42,19.69,0,1464
+zone_132,JFK Airport (Queens),Seasonal-Naive,54.32,75.69,50.51,35.78,0,1464
+zone_132,JFK Airport (Queens),Prophet,44.9,60.36,60.01,38.23,0,1464
+zone_132,JFK Airport (Queens),XGBoost,32.02,43.34,43.97,24.76,0,1464
+zone_236,Upper East Side North (Manhattan),Seasonal-Naive,56.56,98.05,56.17,38.64,11,1464
+zone_236,Upper East Side North (Manhattan),Prophet,69.58,91.74,173.91,65.68,11,1464
+zone_236,Upper East Side North (Manhattan),XGBoost,24.19,36.27,31.7,23.55,11,1464
+zone_162,Midtown East (Manhattan),Seasonal-Naive,41.74,71.67,39.46,30.06,1,1464
+zone_162,Midtown East (Manhattan),Prophet,46.73,64.15,95.44,54.47,1,1464
+zone_162,Midtown East (Manhattan),XGBoost,20.56,30.17,23.96,19.24,1,1464

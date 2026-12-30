@@ -1,0 +1,7 @@
+series_id,series_name,old_mae,old_rmse,old_mape_pct,old_smape_pct,new_mae,new_rmse,new_mape_pct,new_smape_pct
+citywide,Citywide (All NYC Zones),1129.33,1417.5,51.62,36.64,1183.08,1480.94,44.94,37.1
+zone_237,Upper East Side South (Manhattan),73.53,96.43,116.74,61.02,76.31,98.71,114.21,63.35
+zone_161,Midtown Center (Manhattan),77.57,103.69,204.46,58.46,64.63,89.53,97.33,62.46
+zone_132,JFK Airport (Queens),44.9,60.36,60.01,38.23,84.28,114.45,70.62,50.36
+zone_236,Upper East Side North (Manhattan),69.58,91.74,173.91,65.68,69.55,91.69,174.36,65.67
+zone_162,Midtown East (Manhattan),46.73,64.15,95.44,54.47,46.89,65.37,79.21,55.0
